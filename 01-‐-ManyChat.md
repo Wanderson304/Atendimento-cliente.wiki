@@ -16,5 +16,4 @@
 
 10 - [Manychat: automatize seu instagram com chatbot e venda mais](https://www.udemy.com/course/manychat-automacao-instagram-com-chatbot-para-vender-mais/) <br>
 11 - [Chatbot Avançado com Manychat PRO - Seja um Expert](https://www.udemy.com/course/chatbot-avancado-com-manychat-seja-um-expert/) <br>
-12 - [Crie um Chatbot Profissional com Manychat](https://www.udemy.com/course/como-desenvolver-um-chatbot/) <br>
 13 - [Automatize seus processos de vendas utilizando robôs no WhatsApp e Outras Redes Sociais.](https://makebot.com.br/?hsrc=eXRiQm90Q2xpbmljYU0x) <br>
