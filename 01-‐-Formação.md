@@ -25,7 +25,7 @@ Associado a [WhatsTicket](https://github.com/Wanderson304/WhatsTicket/wiki/0-%E2
 
 [Curso Bubble.io Gratuito para Iniciantes - Aprenda do ZERO em 1 aula](https://www.youtube.com/watch?v=J0LdMJgPDDE) <br>
 [Curso Bubble Para Iniciantes [2023] Aprenda Bubble do Zero](https://www.youtube.com/watch?v=YZZqAVdgH2o) <br>
-
+[Avançar para Wzap.chat](https://github.com/Wanderson304/Atendimento-cliente/wiki/02-%E2%80%90-Wzap.chat) <br>
 
 
 
